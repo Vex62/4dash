@@ -3,3 +3,6 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.tmp
+# Contexto local de Claude Code: nunca al repositorio
+CLAUDE.md
+CLAUDE.local.md
